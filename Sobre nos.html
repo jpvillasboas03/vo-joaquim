@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre nós</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Criando senha para acessar área restrita -->
+     <script>
+        function acessar(){
+            const senha = prompt("Digite a senha:");
+            if (senha == "pena e jurema"){
+                window.location.href = "Pagina da corrente.html"
+            } else{
+                alert("Senha incorreta!");
+            }
+        }
+     </script>
+
+    
+
+    <!-- Header = Cabeçalho -->
+    <header class="cabecalho">
+        <a href="index.html"><img class="logop" src="imagens/logo vo.png" alt="Logo" width="40" height="35"></a>
+        <h1 class="titulo1">TULA Casa do Vô Joaquim</h1>
+        <!-- Nav = Menu -->
+        <nav class="botoescab">
+            <a href="index.html">Início</a>
+            <a href="Sobre nos.html">Sobre Nós</a>
+            <a href="como ajudar.html">Como ajudar</a>
+            <a onclick="acessar()" class="contato">Sou da corrente</a>
+        </nav>
+    </header>
+    <h1 style="font-size: 50px;">O que é a casa do Vô?</h1>
+    <h3 style="font-size: 30px;">A TULA casa do Vô Joaquim nasceu de um pedido do próprio vô. <br>
+    Um terreiro de umbanda filhos do terreiro C.E.U Reino de Nanã Buruque localizado em Porto Alegre. <br>
+    Seguimos o ritual do pai Querimbó. Ritual único com dezenas de anos de existência. <br>
+    Trabalhamos sob a bandeira da caridade, sem custos sobre os trabalhos que a casa presta. <br>
+    O regente espiritual da casa é o preto velho Joaquim de Angola. <br>
+    Nossos caciques são caboclo Pena Branca 🪶 e cabocla Jurema 🏹. <br>
+    
+
+    <br>    Salve a Umbanda. <br>
+    Salve os Pretos Velhos. <br>
+    Salve Vô Joaquim.
+    </h3>
+</body>
+</html>

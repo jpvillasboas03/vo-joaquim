@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como ajudar</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="casadovo.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Criando senha para acessar área restrita -->
+     <script>
+        function acessar(){
+            const senha = prompt("Digite a senha:");
+            if (senha == "pena e jurema"){
+                window.location.href = "Pagina da corrente.html"
+            } else{
+                alert("Senha incorreta!");
+            }
+        }
+     </script>
+
+
+    <!-- Header = Cabeçalho -->
+    <header class="cabecalho">
+        <a href="index.html"><img class="logop" src="imagens/logo vo.png" alt="Logo" width="40" height="35"></a>
+        <h1 class="titulo1">TULA Casa do Vô Joaquim</h1>
+        <!-- Nav = Menu -->
+        <nav class="botoescab">
+            <a href="index.html">Início</a>
+            <a href="Sobre nos.html">Sobre Nós</a>
+            <a href="como ajudar.html">Como ajudar</a>
+            <a onclick="acessar()" class="contato">Sou da corrente</a>
+        </nav>
+    </header>
+
+
+    <div class="doacoes">
+        <img src="imagens/doações.png" alt="" width="49%">
+        <img src="imagens/socios.png" alt="" width="49%">
+    </div>
+
+    <div>
+        <h1 style="text-align: center; color: rgb(54, 25, 25);">PIX</h1>
+        <H1 style="text-align: center; color: #8c6a2f;">casadovojoaquim@gmail.com</H1>
+    </div>
+</body>
+</html>
